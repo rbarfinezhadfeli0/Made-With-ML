@@ -1,0 +1,9 @@
+# utils.py - Keywords
+
+## Keyword Index
+
+This file contains 14 extracted keywords from `tests/model/utils.py`.
+
+### data\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### description\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### from_items\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### get_label\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### madewithml\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### other\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### predict\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### predict_proba\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### prediction\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### predictor\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### results\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### sample_ds\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### text\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n### title\n\n**Type**: Identifier found in utils.py\n\n**Reference**: See [utils.py_docs.md](./utils.py_docs.md)\n\n
+---
+*Keywords extracted automatically by Repo Book Generator v1.0.0*

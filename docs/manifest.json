@@ -1,0 +1,502 @@
+{
+  "generator_version": "1.0.0",
+  "repo_source": "rbarfinezhadfeli0/Made-With-ML",
+  "repo_fingerprint": "66e8e437115029422db1a80ff93c308cfcd82648",
+  "scan_timestamp": "2025-11-15T12:39:03.882481Z",
+  "statistics": {
+    "files_scanned": 47,
+    "text_files": 47,
+    "binary_files": 0,
+    "large_files": 0,
+    "total_bytes": 3143202,
+    "total_bytes_human": "3.00 MB"
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 1042,
+      "size_human": "1.0 KB",
+      "extension": "",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 687,
+      "size_human": "687 bytes",
+      "extension": ".txt",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1069,
+      "size_human": "1.0 KB",
+      "extension": "",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "Makefile",
+      "size": 415,
+      "size_human": "415 bytes",
+      "extension": "",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "mkdocs.yml",
+      "size": 520,
+      "size_human": "520 bytes",
+      "extension": ".yml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 833,
+      "size_human": "833 bytes",
+      "extension": ".toml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "size": 627,
+      "size_human": "627 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "README.md",
+      "size": 23563,
+      "size_human": "23.0 KB",
+      "extension": ".md",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "notebooks/benchmarks.ipynb",
+      "size": 158904,
+      "size_human": "155.2 KB",
+      "extension": ".ipynb",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "notebooks/madewithml.ipynb",
+      "size": 2566967,
+      "size_human": "2.4 MB",
+      "extension": ".ipynb",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "notebooks/clear_cell_nums.py",
+      "size": 707,
+      "size_human": "707 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/workflows/documentation.yaml",
+      "size": 482,
+      "size_human": "482 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/workflows/serve.yaml",
+      "size": 976,
+      "size_human": "976 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/workflows/workloads.yaml",
+      "size": 1738,
+      "size_human": "1.7 KB",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": ".github/workflows/json_to_md.py",
+      "size": 2272,
+      "size_human": "2.2 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "datasets/dataset.csv",
+      "size": 142012,
+      "size_human": "138.7 KB",
+      "extension": ".csv",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "datasets/holdout.csv",
+      "size": 35516,
+      "size_human": "34.7 KB",
+      "extension": ".csv",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "datasets/tags.csv",
+      "size": 15488,
+      "size_human": "15.1 KB",
+      "extension": ".csv",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "datasets/projects.csv",
+      "size": 127746,
+      "size_human": "124.8 KB",
+      "extension": ".csv",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "deploy/cluster_env.yaml",
+      "size": 328,
+      "size_human": "328 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "deploy/cluster_compute.yaml",
+      "size": 464,
+      "size_human": "464 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "deploy/jobs/workloads.sh",
+      "size": 2047,
+      "size_human": "2.0 KB",
+      "extension": ".sh",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "deploy/jobs/workloads.yaml",
+      "size": 402,
+      "size_human": "402 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "deploy/services/serve_model.yaml",
+      "size": 480,
+      "size_human": "480 bytes",
+      "extension": ".yaml",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "deploy/services/serve_model.py",
+      "size": 624,
+      "size_human": "624 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/evaluate.py",
+      "size": 5632,
+      "size_human": "5.5 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/utils.py",
+      "size": 3824,
+      "size_human": "3.7 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/tune.py",
+      "size": 7114,
+      "size_human": "6.9 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/models.py",
+      "size": 1911,
+      "size_human": "1.9 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/serve.py",
+      "size": 2628,
+      "size_human": "2.6 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/__init__.py",
+      "size": 46,
+      "size_human": "46 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/predict.py",
+      "size": 5393,
+      "size_human": "5.3 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/data.py",
+      "size": 5666,
+      "size_human": "5.5 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/train.py",
+      "size": 10419,
+      "size_human": "10.2 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "madewithml/config.py",
+      "size": 4212,
+      "size_human": "4.1 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/data/conftest.py",
+      "size": 544,
+      "size_human": "544 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/data/test_dataset.py",
+      "size": 978,
+      "size_human": "978 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/model/utils.py",
+      "size": 274,
+      "size_human": "274 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/model/conftest.py",
+      "size": 529,
+      "size_human": "529 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/model/test_behavioral.py",
+      "size": 1837,
+      "size_human": "1.8 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/test_utils.py",
+      "size": 1811,
+      "size_human": "1.8 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/utils.py",
+      "size": 395,
+      "size_human": "395 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/test_data.py",
+      "size": 1745,
+      "size_human": "1.7 KB",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/conftest.py",
+      "size": 268,
+      "size_human": "268 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/test_train.py",
+      "size": 835,
+      "size_human": "835 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/test_predict.py",
+      "size": 312,
+      "size_human": "312 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    },
+    {
+      "path": "tests/code/test_tune.py",
+      "size": 920,
+      "size_human": "920 bytes",
+      "extension": ".py",
+      "is_text": true,
+      "is_large": false,
+      "category": "text"
+    }
+  ],
+  "text_files_list": [
+    ".github/workflows/documentation.yaml",
+    ".github/workflows/json_to_md.py",
+    ".github/workflows/serve.yaml",
+    ".github/workflows/workloads.yaml",
+    ".gitignore",
+    ".pre-commit-config.yaml",
+    "LICENSE",
+    "Makefile",
+    "README.md",
+    "datasets/dataset.csv",
+    "datasets/holdout.csv",
+    "datasets/projects.csv",
+    "datasets/tags.csv",
+    "deploy/cluster_compute.yaml",
+    "deploy/cluster_env.yaml",
+    "deploy/jobs/workloads.sh",
+    "deploy/jobs/workloads.yaml",
+    "deploy/services/serve_model.py",
+    "deploy/services/serve_model.yaml",
+    "madewithml/__init__.py",
+    "madewithml/config.py",
+    "madewithml/data.py",
+    "madewithml/evaluate.py",
+    "madewithml/models.py",
+    "madewithml/predict.py",
+    "madewithml/serve.py",
+    "madewithml/train.py",
+    "madewithml/tune.py",
+    "madewithml/utils.py",
+    "mkdocs.yml",
+    "notebooks/benchmarks.ipynb",
+    "notebooks/clear_cell_nums.py",
+    "notebooks/madewithml.ipynb",
+    "pyproject.toml",
+    "requirements.txt",
+    "tests/code/conftest.py",
+    "tests/code/test_data.py",
+    "tests/code/test_predict.py",
+    "tests/code/test_train.py",
+    "tests/code/test_tune.py",
+    "tests/code/test_utils.py",
+    "tests/code/utils.py",
+    "tests/data/conftest.py",
+    "tests/data/test_dataset.py",
+    "tests/model/conftest.py",
+    "tests/model/test_behavioral.py",
+    "tests/model/utils.py"
+  ],
+  "binary_files_list": [],
+  "large_files_list": [],
+  "docs_created": 144,
+  "words_estimated": 77610,
+  "bytes_written": 786789,
+  "errors": [],
+  "finalized_timestamp": "2025-11-15T12:44:40.690126Z",
+  "checksums": {
+    "index.md": "4658fa09d64fccbcaf8a0544d1d1743cefc38e328ae283ab21c6de2f63ef1397",
+    "keywords.md": "27585dd6250499c959cd073863f03639ddce4a31e549e1e6eb35a0556a667f35",
+    "comprehensive_book.md": "74f7ca4499eddf7006015ef0bc26897a5699cb59dc46ae16e7031d002b1b380a",
+    "verification_report.md": "f97d62c87b17eaef38e617bf1f826a9e016fd601ba6cdceb49d76a6342b40f3c",
+    "README.md": "37021732e42c09552134e427444c6f36854e6ae24b4449a3d4b4091cfd6feba9"
+  }
+}
